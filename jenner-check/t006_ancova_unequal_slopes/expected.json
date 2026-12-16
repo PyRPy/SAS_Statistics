@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-16T13:02:44.244771Z",
+  "_captured_run_id": "r_c699e28a6c564870a260f6ddf4e5dc35",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.UNEQUAL_SLOPES has 10 observations and 3 variables.",
+    "NOTE: PROCEDURE MIXED used (Total process time):",
+    "NOTE: PROCEDURE MIXED used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

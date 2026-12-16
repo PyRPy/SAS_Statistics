@@ -1,0 +1,52 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data lesson1;
+5          input Fert $ Height;
+6
+7          datalines;
+32         ;
+33         run;
+
+NOTE: The data set WORK.LESSON1 has 24 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34
+35         proc print data=lesson1;
+36         title 'Raw Data for Lesson 1'; run;
+
+NOTE: There were 24 observations read from the data set WORK.LESSON1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37
+38         proc summary data=lesson1;
+39         class fert;
+40         var height;
+41         output out=output1 mean=mean stderr=se;
+42         run;
+NOTE: The data set WORK.OUTPUT1 has 5 observations and 5 variables.
+NOTE: PROCEDURE SUMMARY used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+43         proc print data=output1;
+44         title 'Summary Output for Lesson 1';
+45         run;
+
+NOTE: There were 5 observations read from the data set WORK.OUTPUT1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+46
+47         title; run;
+48         * not very useful;

@@ -1,0 +1,50 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data unequal_slopes;
+5          input gender $ salary years;
+6          datalines;
+17         ;
+
+NOTE: The data set WORK.UNEQUAL_SLOPES has 10 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18         /* orig */
+19         * -------- Step 1: Are all regression slopes = 0 ? --------;
+20         proc mixed data=unequal_slopes;
+21         class gender;
+22         model salary=gender years gender*years;
+23         title 'Covariance Test for Equal Slopes';
+24           /* Note that we found a significant years*gender interaction */
+25           /* so we add the lsmeans for comparisons */
+26           /* With 2 treatments levels we omitted the Tukey adjustment */
+27         lsmeans gender/pdiff at years=1;
+28         lsmeans gender/pdiff at years=3;
+29         lsmeans gender/pdiff at years=5;
+30         run;
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+31
+32         * Generating Covariate Regression Slopes and Intercepts;
+33         proc mixed data=unequal_slopes;
+34         class gender;
+35         model salary=gender gender*years / noint solution;
+36         ods select SolutionF;
+37         title 'Reparameterized Model';
+38         run;
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+39
+40         * Here the intercepts are the Estimates for effects labeled 'gender' and ;
+41         * the slopes are the Estimates for the effect labeled 'years*gender'.;
+42

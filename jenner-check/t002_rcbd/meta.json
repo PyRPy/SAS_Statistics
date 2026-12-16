@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_rcbd",
+  "source_file": "DoE_SAS/L07_RCBD.sas",
+  "source_blob_sha": "3aa99f29b29987c388cb835a9dbce0751d4d9df4",
+  "source_commit": "4fd4fa10ba46d4d7286029d7d417e7e6c35d7453",
+  "notes": "Script copied unmodified from the repo; its inline data is self-contained. autoexec caps input rows only."
+}

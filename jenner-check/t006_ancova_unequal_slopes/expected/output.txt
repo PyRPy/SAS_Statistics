@@ -1,0 +1,110 @@
+                                            Covariance Test for Equal Slopes    13:02 Wednesday, December 16, 2026     1
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                   WORK.UNEQUAL_SLOPES
+                                     Dependent Variable                      salary
+                                     Covariance Structure                  Diagonal
+                                     Estimation Method                         REML
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method            Model-Based
+                                     Degrees of Freedom Method             Residual
+
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              gender           2  f m     
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         1
+                                            Columns in X                  6
+                                            Columns in Z                  0
+                                            Subjects                      1
+                                            Max Obs per Subject          10
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            10
+                                       Number of Observations Used            10
+                                       Number of Observations Not Used         0
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm  Estimate
+                                             --------  --------
+                                             Residual   10.0000
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood         38.7
+                                           AIC (Smaller is Better)       40.7
+                                           AICC (Smaller is Better)      41.7
+                                           BIC (Smaller is Better)       40.5
+
+                                             Type 3 Tests of Fixed Effects            
+
+                                  Effect          Num DF    Den DF   F Value    Pr > F
+                                  ------------  --------  --------  --------  --------
+                                  gender               1         6      6.55    0.0430
+                                  years                1         6    800.00    <.0001
+                                  gender*years         1         6     50.00    0.0004
+
+                                                  Least Squares Means                       
+                                                     Effect=gender                          
+
+                            gender    Estimate  Standard Error        DF   t Value  Pr > |t|
+                            --------  --------  --------------  --------  --------  --------
+                            f          18.0000          2.4495         6      7.35    0.0003
+                            m          40.0000          2.4495         6     16.33    <.0001
+
+                                           Differences of Least Squares Means                    
+                                                     Effect=gender                               
+
+                       gender    _gender   Estimate  Standard Error        DF   t Value  Pr > |t|
+                       --------  --------  --------  --------------  --------  --------  --------
+                       f         m         -22.0000          3.4641         6     -6.35    0.0007
+
+                                                  Least Squares Means                       
+                                                     Effect=gender                          
+
+                            gender    Estimate  Standard Error        DF   t Value  Pr > |t|
+                            --------  --------  --------------  --------  --------  --------
+                            f          48.0000          1.4142         6     33.94    <.0001
+                            m          90.0000          1.4142         6     63.64    <.0001
+
+                                           Differences of Least Squares Means                    
+                                                     Effect=gender                               
+
+                       gender    _gender   Estimate  Standard Error        DF   t Value  Pr > |t|
+                       --------  --------  --------  --------------  --------  --------  --------
+                       f         m         -42.0000          2.0000         6    -21.00    <.0001
+
+                                                  Least Squares Means                       
+                                                     Effect=gender                          
+
+                            gender    Estimate  Standard Error        DF   t Value  Pr > |t|
+                            --------  --------  --------------  --------  --------  --------
+                            f          78.0000          2.4495         6     31.84    <.0001
+                            m           140.00          2.4495         6     57.15    <.0001
+
+                                           Differences of Least Squares Means                    
+                                                     Effect=gender                               
+
+                       gender    _gender   Estimate  Standard Error        DF   t Value  Pr > |t|
+                       --------  --------  --------  --------------  --------  --------  --------
+                       f         m         -62.0000          3.4641         6    -17.90    <.0001
+
+                                                 Reparameterized Model          13:02 Wednesday, December 16, 2026     2
+
+                                                  The Mixed Procedure
+                                               Solution for Fixed Effects                          
+
+                     Effect        gender    Estimate  Standard Error        DF   t Value  Pr > |t|
+                     ------------  --------  --------  --------------  --------  --------  --------
+                     gender        f           3.0000          3.3166         6      0.90    0.4006
+                     gender        m          15.0000          3.3166         6      4.52    0.0040
+                     gender*years  f          15.0000          1.0000         6     15.00    <.0001
+                     gender*years  m          25.0000          1.0000         6     25.00    <.0001

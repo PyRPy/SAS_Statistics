@@ -1,0 +1,123 @@
+                                                   The Jenner System            13:02 Wednesday, December 16, 2026     1
+
+                                                  The Mixed Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.RCBD_ONEWAY
+                                      Dependent Variable                   height
+                                      Covariance Structure               Diagonal
+                                      Estimation Method                    Type 3
+                                      Residual Variance Method            Profile
+                                      Fixed Effects SE Method         Model-Based
+                                      Degrees of Freedom Method          Residual
+
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          fert             4  Control F1 F2 F3
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         1
+                                            Columns in X                  5
+                                            Columns in Z                  0
+                                            Subjects                      1
+                                            Max Obs per Subject          24
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            24
+                                       Number of Observations Used            24
+                                       Number of Observations Not Used         0
+
+                                              Type 3 Analysis of Variance                                             
+
+  Source          DF  Sum of Squares  Mean Square  Expected Mean Square     Error Term    Error DF   F Value    Pr > F
+  --------  --------  --------------  -----------  -----------------------  ------------  --------  --------  --------
+  fert             3      251.440000    83.813333  Var(Residual) + Q(fert)  MS(Residual)        20     27.46    <.0001
+  Residual        20       61.033333     3.051667  Var(Residual)                                                      
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm  Estimate
+                                             --------  --------
+                                             Residual    3.0517
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood         86.2
+                                           AIC (Smaller is Better)       88.2
+                                           AICC (Smaller is Better)      88.5
+                                           BIC (Smaller is Better)       89.2
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    fert             3        20     27.46    <.0001
+
+                                                   The Jenner System            13:02 Wednesday, December 16, 2026     2
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                      WORK.RCBD_ONEWAY
+                                     Dependent Variable                      height
+                                     Covariance Structure       Variance Components
+                                     Estimation Method                       Type 3
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method            Model-Based
+                                     Degrees of Freedom Method          Containment
+
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          block            6  1 2 3 4 5 6     
+                                          fert             4  Control F1 F2 F3
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         2
+                                            Columns in X                  5
+                                            Columns in Z                  6
+                                            Subjects                      1
+                                            Max Obs per Subject          24
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            24
+                                       Number of Observations Used            24
+                                       Number of Observations Not Used         0
+
+                                               Convergence criteria met.
+
+
+                                               Type 3 Analysis of Variance                                               
+
+Source          DF  Sum of Squares  Mean Square  Expected Mean Square          Error Term    Error DF   F Value    Pr > F
+--------  --------  --------------  -----------  ----------------------------  ------------  --------  --------  --------
+fert             3      251.440000    83.813333  Var(Residual) + Q(fert)       MS(Residual)        15    162.96    <.0001
+block            5       53.318333    10.663667  Var(Residual) + 4 Var(block)  MS(Residual)        15     20.73    <.0001
+Residual        15        7.715000     0.514333  Var(Residual)                                                           
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm  Estimate
+                                             --------  --------
+                                             block       2.5373
+                                             Residual    0.5143
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood         65.8
+                                           AIC (Smaller is Better)       69.8
+                                           AICC (Smaller is Better)      70.5
+                                           BIC (Smaller is Better)       69.4
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    fert             3        15    162.96    <.0001
