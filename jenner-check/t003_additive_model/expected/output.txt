@@ -1,0 +1,125 @@
+                                                   The Jenner System            13:02 Wednesday, December 16, 2026     1
+
+                                                  The Mixed Procedure
+                                                   Model Information           
+
+                                        Data Set                   WORK.GLUCOSE
+                                        Dependent Variable              Glucose
+                                        Covariance Structure           Diagonal
+                                        Estimation Method                Type 3
+                                        Residual Variance Method        Profile
+                                        Fixed Effects SE Method     Model-Based
+                                        Degrees of Freedom Method      Residual
+
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Method           2  1 2     
+                                              Doping           3  1 2 3   
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         1
+                                            Columns in X                 12
+                                            Columns in Z                  0
+                                            Subjects                      1
+                                            Max Obs per Subject          18
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            18
+                                       Number of Observations Used            18
+                                       Number of Observations Not Used         0
+
+                                                       Type 3 Analysis of Variance                                                        
+
+Source               DF  Sum of Squares   Mean Square  Expected Mean Square                     Error Term    Error DF   F Value    Pr > F
+-------------  --------  --------------  ------------  ---------------------------------------  ------------  --------  --------  --------
+Method                1      263.733889    263.733889  Var(Residual) + Q(Method,Method*Doping)  MS(Residual)        12     98.35    <.0001
+Doping                2    57025.781111  28512.890556  Var(Residual) + Q(Doping,Method*Doping)  MS(Residual)        12  10632.53    <.0001
+Method*Doping         2       13.821111      6.910556  Var(Residual) + Q(Method*Doping)         MS(Residual)        12      2.58    0.1172
+Residual             12       32.180000      2.681667  Var(Residual)                                                                      
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm  Estimate
+                                             --------  --------
+                                             Residual    2.6817
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood         52.5
+                                           AIC (Smaller is Better)       54.5
+                                           AICC (Smaller is Better)      54.9
+                                           BIC (Smaller is Better)       55.0
+
+                                             Type 3 Tests of Fixed Effects            
+
+                                 Effect           Num DF    Den DF   F Value    Pr > F
+                                 -------------  --------  --------  --------  --------
+                                 Method                1        12     98.35    <.0001
+                                 Doping                2        12  10632.53    <.0001
+                                 Method*Doping         2        12      2.58    0.1172
+
+                                                   The Jenner System            13:02 Wednesday, December 16, 2026     2
+
+                                                  The Mixed Procedure
+                                                   Model Information           
+
+                                        Data Set                   WORK.GLUCOSE
+                                        Dependent Variable              Glucose
+                                        Covariance Structure           Diagonal
+                                        Estimation Method                Type 3
+                                        Residual Variance Method        Profile
+                                        Fixed Effects SE Method     Model-Based
+                                        Degrees of Freedom Method      Residual
+
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Method           2  1 2     
+                                              Doping           3  1 2 3   
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         1
+                                            Columns in X                  6
+                                            Columns in Z                  0
+                                            Subjects                      1
+                                            Max Obs per Subject          18
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            18
+                                       Number of Observations Used            18
+                                       Number of Observations Not Used         0
+
+                                              Type 3 Analysis of Variance                                              
+
+Source          DF  Sum of Squares   Mean Square  Expected Mean Square       Error Term    Error DF   F Value    Pr > F
+--------  --------  --------------  ------------  -------------------------  ------------  --------  --------  --------
+Method           1      263.733889    263.733889  Var(Residual) + Q(Method)  MS(Residual)        14     80.26    <.0001
+Doping           2    57025.781111  28512.890556  Var(Residual) + Q(Doping)  MS(Residual)        14   8677.63    <.0001
+Residual        14       46.001111      3.285794  Var(Residual)                                                        
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm  Estimate
+                                             --------  --------
+                                             Residual    3.2858
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood         63.3
+                                           AIC (Smaller is Better)       65.3
+                                           AICC (Smaller is Better)      65.6
+                                           BIC (Smaller is Better)       65.9
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Method           1        14     80.26    <.0001
+                                    Doping           2        14   8677.63    <.0001

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-16T13:02:44.316134Z",
+  "_captured_run_id": "r_6fdf76dc9ea045cb82a46d18da41983a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.BATTERY has 16 observations and 3 variables.",
+    "NOTE: There were 16 observations read from the data set WORK.BATTERY.",
+    "NOTE: PROCEDURE PRINT used (Total process time):",
+    "NOTE: PROCEDURE GLM used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

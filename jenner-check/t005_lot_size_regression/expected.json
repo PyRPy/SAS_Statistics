@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-16T13:02:44.290800Z",
+  "_captured_run_id": "r_d2b477d7823447d1a1c229ff4c417778",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CH1TAB01 has 25 observations and 2 variables.",
+    "NOTE: PROCEDURE SQL used (Total process time):",
+    "NOTE: There were 25 observations read from the data set WORK.TEMP.",
+    "NOTE: PROCEDURE PRINT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

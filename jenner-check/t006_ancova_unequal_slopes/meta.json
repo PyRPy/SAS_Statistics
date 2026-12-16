@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_ancova_unequal_slopes",
+  "source_file": "DoE_SAS/L10_ancova_salary_unequal_slopes.sas",
+  "source_blob_sha": "4dfb75f23aa07423dac7043f98ade2824ea1d56a",
+  "source_commit": "4fd4fa10ba46d4d7286029d7d417e7e6c35d7453",
+  "notes": "Script copied unmodified from the repo; its inline data is self-contained. autoexec caps input rows only."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_one_way_anova",
+  "source_file": "DoE_SAS/L01_one_way_anova.sas",
+  "source_blob_sha": "608ea05453723ff54c4ffdc285c8969169072b73",
+  "source_commit": "4fd4fa10ba46d4d7286029d7d417e7e6c35d7453",
+  "notes": "Script copied unmodified from the repo; its inline data is self-contained. autoexec caps input rows only."
+}

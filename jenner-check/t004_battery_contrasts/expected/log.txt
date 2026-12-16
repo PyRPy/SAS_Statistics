@@ -1,0 +1,42 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          * battery.sas, battery experiment, Table 4.1, p94;
+5          ;
+6          DATA BATTERY;
+7            INPUT TYPE LPUC ORDER;
+8            DATALINES;
+25         ;
+
+NOTE: The data set WORK.BATTERY has 16 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26         PROC PRINT DATA = BATTERY;
+27         RUN;
+
+NOTE: There were 16 observations read from the data set WORK.BATTERY.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28
+29         PROC GLM;
+30           CLASS TYPE;
+31           MODEL LPUC = TYPE;
+32           ESTIMATE 'DUTY'      TYPE  1  1 -1 -1 / DIVISOR = 2;
+33           ESTIMATE 'BRAND'     TYPE  1 -1  1 -1 / DIVISOR = 2;
+34           ESTIMATE 'INTERACTN' TYPE  1 -1 -1  1 / DIVISOR = 2;
+35           CONTRAST 'BRAND'     TYPE  1 -1  1 -1;
+36           LSMEANS TYPE / ADJUST=TUKEY CL PDIFF ALPHA=0.01;
+37         run;
+38         QUIT;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.39 seconds
+      cpu time            0.39 seconds
+      
+
